@@ -1,30 +1,35 @@
 #!/usr/bin/env python3
-"""The Fridge at Midnight.
+"""Opening the fridge at midnight.
 
-Midnight fridge-opening is never about food, it
-is about checking whether life improved since
-the last look. The line frames it as a meeting
-with an employee who has no new information,
-which is the exact shame of standing in the
-cold light eating nothing, on purpose, twice.
+Nobody opens it for food at that hour; they open
+it to check whether life has improved since the
+last look. Framing the fridge as an employee with
+no new information captures the shame of standing
+in the cold light, eating nothing, on purpose,
+for the second time in an hour.
 """
 
 import os
 
-# Revision pass: wording tightened, output unchanged.
+LIMIT = 280  # gate cap for this bounty
+LINE = (
+    "Opening the fridge at midnight is just asking an employee",
+    "if anything has changed, knowing full well you ate",
+    "the change at eleven.",
+)
 
 
 def text():
-    line = 'Opening the fridge at midnight is just asking an employee if anything has changed, knowing full well you ate the change at eleven.'
-    assert len(line) <= 280
+    line = " ".join(LINE)
+    assert len(line) <= LIMIT
     return line
 
 
 def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w") as f:
-        f.write(text() + "\n")
+    target = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(target, exist_ok=True)
+    with open(os.path.join(target, "entry.txt"), "w") as handle:
+        handle.write(text() + "\n")
     print(text())
 
 
