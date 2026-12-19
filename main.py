@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
 """Opening the fridge at midnight.
 
-Nobody opens it for food at that hour; they open
-it to check whether life has improved since the
-last look. Framing the fridge as an employee with
-no new information captures the shame of standing
-in the cold light, eating nothing, on purpose,
-for the second time in an hour.
+The comedy is the ritual: nobody expects new food to have
+appeared, yet the door opens anyway, as if the fridge might
+have quietly restocked itself out of pity. Casting the
+leftover rice as the bearer of an unchanged report makes
+the disappointment bureaucratic, which is funnier than
+hunger: a status meeting nobody scheduled, held in cold light.
 """
 
 import os
 
 LIMIT = 280  # gate cap for this bounty
 LINE = (
-    "Opening the fridge at midnight is just asking an employee",
-    "if anything has changed, knowing full well you ate",
-    "the change at eleven.",
+    "I open the fridge at midnight not for food but for a",
+    "progress report, and the leftover rice, unchanged since",
+    "dinner, files the same disappointing update.",
 )
 
 
